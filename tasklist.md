@@ -1,0 +1,18 @@
+# Project Task List
+
+1.  **Investigate** and finalize the Twilio Business Associate Addendum (BAA) to ensure all selected services are HIPAA-eligible. (Primary: Atharv)
+2.  **Specify** the secure cloud backend architecture (AWS/Azure), including network security and data encryption policies. (Primary: Atharv)
+3.  **Design** the secure PostgreSQL database schema for storing PHI, call metadata, transcripts, and AI-generated summaries. (Primary: Atharv)
+4.  **Develop** the initial backend webhook to receive and handle inbound calls from Twilio Programmable Voice. (Primary: Atharv)
+5.  **Implement** the Twilio Media Streams integration to capture and buffer live call audio for transcription. (Primary: Atharv)
+6.  **Integrate** the OpenAI Whisper API (or alternative) for real-time speech-to-text transcription. (Primary: Atharv)
+7.  **Design** the prompt engineering and logic for the GPT-based intent recognition model to classify call urgency (urgent, non-urgent, complex). (Primary: Atharv)
+8.  **Develop** the secure routing module to forward urgent calls or send alerts to on-call providers via Twilio Messaging. (Primary: Atharv)
+9.  **Implement** the Twilio Messaging workflow for sending non-urgent follow-ups and automated appointment reminders to patients. (Primary: Atharv)
+10. **Configure** the basic Twilio Flex Agent Desktop for handling escalated calls from the AI. (Primary: Atharv)
+11. **Obtain** and integrate a third-party scheduling API (e.g., Acuity, Calendly) for automated appointment booking. (Primary: Atharv)
+12. **Develop** the post-call processing module to generate AI-based call summaries. (Primary: Atharv)
+13. **Implement** the CRM/EHR sync feature to automatically update patient records post-call. (Primary: Atharv)
+14. **Test** the end-to-end call flow, validating transcription accuracy, intent classification, and routing logic. (Primary: Atharv)
+15. **Document** all API endpoints, data models, and the HIPAA compliance strategy in the project repository. (Primary: Atharv)
+16. **Refine** the sentiment and emotion analysis pipeline to flag calls for manual review. (Primary: Atharv)
